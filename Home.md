@@ -1,16 +1,17 @@
 ## Overlay version check
 
-_Last updated: 2026-09-15T11:33:22Z (automated)_
+_Last updated: 2026-09-15T11:52:43Z (automated)_
 
-| Status | Count |
-| --- | --- |
-| ERROR: could not read package.json | 1 |
-| ERROR: could not read source.json | 1 |
-| ERROR: major version change | 14 |
-| ERROR: minor version change | 9 |
-| ERROR: patch version change | 16 |
-| OK | 19 |
-| Sum | 60 |
+| Status | Count | % |
+| --- | --- | --- |
+| ERROR: could not read package.json | 1 | 1.7% |
+| ERROR: could not read source.json | 1 | 1.7% |
+| ERROR: major version change | 14 | 23.3% |
+| ERROR: minor version change | 9 | 15.0% |
+| ERROR: patch version change | 16 | 26.7% |
+| OK | 19 | 31.7% |
+| NOK | 41 | 68.3% |
+| Sum | 60 | 100% |
 
 | Overlay workspace | Overlay package folder | Source backstage version | Source package name | Source package version | Status / Error |
 | --- | --- | --- | --- | --- | --- |
