@@ -1,6 +1,6 @@
 ## Overlay version check
 
-_Last updated: 2026-09-15T09:31:31Z (automated)_
+_Last updated: 2026-09-15T11:33:22Z (automated)_
 
 | Status | Count |
 | --- | --- |
@@ -57,7 +57,7 @@ _Last updated: 2026-09-15T09:31:31Z (automated)_
 | quay | plugins/quay | 1.54.7 | @backstage-community/plugin-quay | 1.38.1 | ERROR: backstage-community-plugin-quay.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-quay:bs_1.54.6__1.38.0' does not end with '__1.38.1'; backstage-community-plugin-quay.yaml: spec.version '1.38.0' does not match package version '1.38.1' (patch version change) |
 | quay | plugins/quay-actions | 1.54.7 | @backstage-community/plugin-scaffolder-backend-module-quay | 2.22.1 | ERROR: backstage-community-plugin-scaffolder-backend-module-quay.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-quay:bs_1.54.6__2.22.0' does not end with '__2.22.1'; backstage-community-plugin-scaffolder-backend-module-quay.yaml: spec.version '2.22.0' does not match package version '2.22.1' (patch version change) |
 | quay | plugins/quay-backend | 1.54.7 | @backstage-community/plugin-quay-backend | 1.18.1 | ERROR: backstage-community-plugin-quay-backend.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-quay-backend:bs_1.54.6__1.18.0' does not end with '__1.18.1'; backstage-community-plugin-quay-backend.yaml: spec.version '1.18.0' does not match package version '1.18.1' (patch version change) |
-| quickstart | plugins/quickstart | 1.52.1 | @red-hat-developer-hub/backstage-plugin-quickstart | 2.0.1 | OK |
+| quickstart | plugins/quickstart | 1.54.6 | @red-hat-developer-hub/backstage-plugin-quickstart | 2.0.1 | OK |
 | rbac | plugins/rbac | 1.54.7 | @backstage-community/plugin-rbac | 2.3.0 | OK |
 | scorecard | plugins/scorecard | 1.54.6 | @red-hat-developer-hub/backstage-plugin-scorecard | 4.2.0 | ERROR: rhdh-backstage-plugin-scorecard.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-scorecard:bs_1.52.0__4.1.0' does not end with '__4.2.0'; rhdh-backstage-plugin-scorecard.yaml: spec.version '4.1.0' does not match package version '4.2.0' (minor version change) |
 | scorecard | plugins/scorecard-backend | 1.54.6 | @red-hat-developer-hub/backstage-plugin-scorecard-backend | 4.2.0 | ERROR: rhdh-backstage-plugin-scorecard-backend.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-scorecard-backend:bs_1.52.0__4.1.0' does not end with '__4.2.0'; rhdh-backstage-plugin-scorecard-backend.yaml: spec.version '4.1.0' does not match package version '4.2.0' (minor version change) |
