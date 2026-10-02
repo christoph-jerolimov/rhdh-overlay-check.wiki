@@ -1,6 +1,6 @@
 ## Overlay version check
 
-_Last updated: 2026-10-01T12:57:56Z (automated)_
+_Last updated: 2026-10-02T12:19:58Z (automated)_
 
 | Status | Count | % |
 | --- | --- | --- |
@@ -58,7 +58,7 @@ _Last updated: 2026-10-01T12:57:56Z (automated)_
 | quay | plugins/quay-actions | 1.54.7 | @backstage-community/plugin-scaffolder-backend-module-quay | 2.22.1 | OK |
 | quay | plugins/quay-backend | 1.54.7 | @backstage-community/plugin-quay-backend | 1.18.1 | OK |
 | quickstart | plugins/quickstart | 1.54.6 | @red-hat-developer-hub/backstage-plugin-quickstart | 2.2.0 | OK |
-| rbac | plugins/rbac | 1.54.7 | @backstage-community/plugin-rbac | 2.3.4 | ERROR: backstage-community-plugin-rbac.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-rbac:bs_1.54.6__2.3.1' does not end with '__2.3.4'; backstage-community-plugin-rbac.yaml: spec.version '2.3.1' does not match package version '2.3.4' (patch version change) |
+| rbac | plugins/rbac | 1.54.7 | @backstage-community/plugin-rbac | 2.3.5 | ERROR: backstage-community-plugin-rbac.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-rbac:bs_1.54.6__2.3.1' does not end with '__2.3.5'; backstage-community-plugin-rbac.yaml: spec.version '2.3.1' does not match package version '2.3.5' (patch version change) |
 | scorecard | plugins/scorecard | 1.54.6 | @red-hat-developer-hub/backstage-plugin-scorecard | 4.4.1 | OK |
 | scorecard | plugins/scorecard-backend | 1.54.6 | @red-hat-developer-hub/backstage-plugin-scorecard-backend | 4.4.1 | OK |
 | scorecard | plugins/scorecard-backend-module-github | 1.54.6 | @red-hat-developer-hub/backstage-plugin-scorecard-backend-module-github | 4.4.1 | OK |
