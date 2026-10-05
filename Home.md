@@ -1,6 +1,6 @@
 ## Overlay version check
 
-_Last updated: 2026-10-02T12:19:58Z (automated)_
+_Last updated: 2026-10-05T14:20:25Z (automated)_
 
 | Status | Count | % |
 | --- | --- | --- |
