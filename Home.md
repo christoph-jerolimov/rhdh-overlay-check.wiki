@@ -1,6 +1,6 @@
 ## Overlay version check
 
-_Last updated: 2026-10-05T14:20:25Z (automated)_
+_Last updated: 2026-10-06T13:11:19Z (automated)_
 
 | Status | Count | % |
 | --- | --- | --- |
@@ -30,7 +30,7 @@ _Last updated: 2026-10-05T14:20:25Z (automated)_
 | analytics | plugins/analytics-module-newrelic-browser | 1.54.5 | @backstage-community/plugin-analytics-module-newrelic-browser | 0.22.1 | OK |
 | analytics | plugins/analytics-provider-segment | 1.54.5 | @backstage-community/plugin-analytics-provider-segment | 2.0.0 | OK |
 | app-defaults | plugins/app-auth | 1.54.6 | @red-hat-developer-hub/backstage-plugin-app-auth | 1.2.0 | OK |
-| app-defaults | plugins/app-defaults | 1.54.6 | @red-hat-developer-hub/backstage-plugin-app-defaults | 1.10.0 | OK |
+| app-defaults | plugins/app-defaults | 1.54.6 | @red-hat-developer-hub/backstage-plugin-app-defaults | 1.11.0 | OK |
 | app-defaults | plugins/app-integrations | 1.54.6 | @red-hat-developer-hub/backstage-plugin-app-integrations | 1.1.1 | OK |
 | argocd | plugins/argocd | 1.54.7 | @backstage-community/plugin-argocd | 3.1.3 | OK |
 | argocd | plugins/argocd-backend | 1.54.7 | @backstage-community/plugin-argocd-backend | 1.7.2 | OK |
