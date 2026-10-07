@@ -1,6 +1,6 @@
 ## Overlay version check
 
-_Last updated: 2026-10-06T13:11:19Z (automated)_
+_Last updated: 2026-10-07T13:07:40Z (automated)_
 
 | Status | Count | % |
 | --- | --- | --- |
@@ -58,7 +58,7 @@ _Last updated: 2026-10-06T13:11:19Z (automated)_
 | quay | plugins/quay-actions | 1.54.7 | @backstage-community/plugin-scaffolder-backend-module-quay | 2.22.1 | OK |
 | quay | plugins/quay-backend | 1.54.7 | @backstage-community/plugin-quay-backend | 1.18.1 | OK |
 | quickstart | plugins/quickstart | 1.54.6 | @red-hat-developer-hub/backstage-plugin-quickstart | 2.2.0 | OK |
-| rbac | plugins/rbac | 1.54.7 | @backstage-community/plugin-rbac | 2.3.5 | ERROR: backstage-community-plugin-rbac.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-rbac:bs_1.54.6__2.3.1' does not end with '__2.3.5'; backstage-community-plugin-rbac.yaml: spec.version '2.3.1' does not match package version '2.3.5' (patch version change) |
+| rbac | plugins/rbac | 1.54.7 | @backstage-community/plugin-rbac | 2.3.6 | ERROR: backstage-community-plugin-rbac.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-rbac:bs_1.54.6__2.3.1' does not end with '__2.3.6'; backstage-community-plugin-rbac.yaml: spec.version '2.3.1' does not match package version '2.3.6' (patch version change) |
 | scorecard | plugins/scorecard | 1.54.6 | @red-hat-developer-hub/backstage-plugin-scorecard | 4.4.1 | OK |
 | scorecard | plugins/scorecard-backend | 1.54.6 | @red-hat-developer-hub/backstage-plugin-scorecard-backend | 4.4.1 | OK |
 | scorecard | plugins/scorecard-backend-module-github | 1.54.6 | @red-hat-developer-hub/backstage-plugin-scorecard-backend-module-github | 4.4.1 | OK |
@@ -75,5 +75,5 @@ _Last updated: 2026-10-06T13:11:19Z (automated)_
 | tekton | plugins/tekton | 1.54.7 | @backstage-community/plugin-tekton | 4.0.5 | OK |
 | theme | plugins/theme | 1.54.6 | @red-hat-developer-hub/backstage-plugin-theme | 1.4.0 | OK |
 | theme | plugins/qe-theme | 1.54.6 | @red-hat-developer-hub/backstage-plugin-qe-theme | 0.12.0 | OK |
-| topology | plugins/topology | 1.54.7 | @backstage-community/plugin-topology | 3.0.6 | ERROR: backstage-community-plugin-topology.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-topology:bs_1.54.6__3.0.1!backstage-community-plugin-topology' does not end with '__3.0.6'; backstage-community-plugin-topology.yaml: spec.version '3.0.1' does not match package version '3.0.6' (patch version change) |
+| topology | plugins/topology | 1.54.7 | @backstage-community/plugin-topology | 3.0.7 | ERROR: backstage-community-plugin-topology.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-topology:bs_1.54.6__3.0.1!backstage-community-plugin-topology' does not end with '__3.0.7'; backstage-community-plugin-topology.yaml: spec.version '3.0.1' does not match package version '3.0.7' (patch version change) |
 | translations | plugins/translations | 1.54.6 | @red-hat-developer-hub/backstage-plugin-translations | 0.6.0 | OK |
