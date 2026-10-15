@@ -1,13 +1,13 @@
 ## Overlay version check
 
-_Last updated: 2026-10-14T11:37:36Z (automated)_
+_Last updated: 2026-10-15T11:16:15Z (automated)_
 
 | Status | Count | % |
 | --- | --- | --- |
 | ERROR: could not read source.json | 1 | 1.6% |
-| ERROR: patch version change | 6 | 9.5% |
-| OK | 56 | 88.9% |
-| NOK | 7 | 11.1% |
+| ERROR: patch version change | 5 | 7.9% |
+| OK | 57 | 90.5% |
+| NOK | 6 | 9.5% |
 | Sum | 63 | 100% |
 
 | Overlay workspace | Overlay package folder | Source backstage version | Source package name | Source package version | Status / Error |
@@ -56,7 +56,7 @@ _Last updated: 2026-10-14T11:37:36Z (automated)_
 | quay | plugins/quay-actions | 1.54.7 | @backstage-community/plugin-scaffolder-backend-module-quay | 2.22.1 | OK |
 | quay | plugins/quay-backend | 1.54.7 | @backstage-community/plugin-quay-backend | 1.18.1 | OK |
 | quickstart | plugins/quickstart | 1.54.6 | @red-hat-developer-hub/backstage-plugin-quickstart | 2.2.0 | OK |
-| rbac | plugins/rbac | 1.54.7 | @backstage-community/plugin-rbac | 2.3.6 | ERROR: backstage-community-plugin-rbac.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-rbac:bs_1.54.9__2.3.1' does not end with '__2.3.6'; backstage-community-plugin-rbac.yaml: spec.version '2.3.1' does not match package version '2.3.6' (patch version change) |
+| rbac | plugins/rbac | 1.54.7 | @backstage-community/plugin-rbac | 2.3.6 | OK |
 | scorecard | plugins/scorecard | 1.54.6 | @red-hat-developer-hub/backstage-plugin-scorecard | 4.5.2 | OK |
 | scorecard | plugins/scorecard-backend | 1.54.6 | @red-hat-developer-hub/backstage-plugin-scorecard-backend | 4.5.2 | OK |
 | scorecard | plugins/scorecard-backend-module-github | 1.54.6 | @red-hat-developer-hub/backstage-plugin-scorecard-backend-module-github | 4.5.2 | OK |
