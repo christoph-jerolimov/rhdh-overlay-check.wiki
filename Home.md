@@ -1,6 +1,6 @@
 ## Overlay version check
 
-_Last updated: 2026-10-15T11:16:15Z (automated)_
+_Last updated: 2026-10-16T11:10:51Z (automated)_
 
 | Status | Count | % |
 | --- | --- | --- |
@@ -40,8 +40,8 @@ _Last updated: 2026-10-15T11:16:15Z (automated)_
 | global-header | plugins/global-header | 1.54.6 | @red-hat-developer-hub/backstage-plugin-global-header | 3.2.0 | OK |
 | homepage | plugins/homepage | 1.54.6 | @red-hat-developer-hub/backstage-plugin-homepage | 3.1.0 | OK |
 | homepage | plugins/homepage-backend | 1.54.6 | @red-hat-developer-hub/backstage-plugin-homepage-backend | 0.6.0 | OK |
-| intelligent-assistant | plugins/intelligent-assistant | 1.54.6 | @red-hat-developer-hub/backstage-plugin-intelligent-assistant | 5.3.9 | OK |
-| intelligent-assistant | plugins/intelligent-assistant-backend | 1.54.6 | @red-hat-developer-hub/backstage-plugin-intelligent-assistant-backend | 5.3.9 | OK |
+| intelligent-assistant | plugins/intelligent-assistant | 1.54.6 | @red-hat-developer-hub/backstage-plugin-intelligent-assistant | 5.3.10 | OK |
+| intelligent-assistant | plugins/intelligent-assistant-backend | 1.54.6 | @red-hat-developer-hub/backstage-plugin-intelligent-assistant-backend | 5.3.10 | OK |
 | jfrog-artifactory | plugins/jfrog-artifactory | 1.54.7 | @backstage-community/plugin-jfrog-artifactory | 2.0.3 | OK |
 | multi-source-security-viewer | plugins/multi-source-security-viewer | 1.54.5 | @backstage-community/plugin-multi-source-security-viewer | 1.0.3 | OK |
 | multi-source-security-viewer | plugins/multi-source-security-viewer-backend | 1.54.5 | @backstage-community/plugin-multi-source-security-viewer-backend | 0.7.0 | OK |
