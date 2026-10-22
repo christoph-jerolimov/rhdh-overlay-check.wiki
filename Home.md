@@ -1,13 +1,12 @@
 ## Overlay version check
 
-_Last updated: 2026-10-21T11:35:52Z (automated)_
+_Last updated: 2026-10-22T11:35:44Z (automated)_
 
 | Status | Count | % |
 | --- | --- | --- |
 | ERROR: could not read source.json | 1 | 1.6% |
-| ERROR: patch version change | 5 | 7.9% |
-| OK | 57 | 90.5% |
-| NOK | 6 | 9.5% |
+| OK | 62 | 98.4% |
+| NOK | 1 | 1.6% |
 | Sum | 63 | 100% |
 
 | Overlay workspace | Overlay package folder | Source backstage version | Source package name | Source package version | Status / Error |
@@ -37,7 +36,7 @@ _Last updated: 2026-10-21T11:35:52Z (automated)_
 | extensions | plugins/catalog-backend-module-extensions | 1.54.6 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-extensions | 1.0.2 | OK |
 | extensions | plugins/extensions | 1.54.6 | @red-hat-developer-hub/backstage-plugin-extensions | 1.0.2 | OK |
 | extensions | plugins/extensions-backend | 1.54.6 | @red-hat-developer-hub/backstage-plugin-extensions-backend | 1.0.2 | OK |
-| global-header | plugins/global-header | 1.54.6 | @red-hat-developer-hub/backstage-plugin-global-header | 3.2.0 | OK |
+| global-header | plugins/global-header | 1.54.6 | @red-hat-developer-hub/backstage-plugin-global-header | 3.2.1 | OK |
 | homepage | plugins/homepage | 1.54.6 | @red-hat-developer-hub/backstage-plugin-homepage | 3.1.0 | OK |
 | homepage | plugins/homepage-backend | 1.54.6 | @red-hat-developer-hub/backstage-plugin-homepage-backend | 0.6.0 | OK |
 | intelligent-assistant | plugins/intelligent-assistant | 1.54.6 | @red-hat-developer-hub/backstage-plugin-intelligent-assistant | 5.3.10 | OK |
@@ -47,11 +46,11 @@ _Last updated: 2026-10-21T11:35:52Z (automated)_
 | multi-source-security-viewer | plugins/multi-source-security-viewer-backend | 1.54.5 | @backstage-community/plugin-multi-source-security-viewer-backend | 0.7.0 | OK |
 | nexus-repository-manager | plugins/nexus-repository-manager | 1.54.7 | @backstage-community/plugin-nexus-repository-manager | 1.27.4 | OK |
 | ocm |  |  |  |  | ERROR: could not read .clones/overlay/workspaces/ocm/source.json: ENOENT: no such file or directory, open '.clones/overlay/workspaces/ocm/source.json' |
-| orchestrator | plugins/orchestrator | 1.54.6 | @red-hat-developer-hub/backstage-plugin-orchestrator | 6.2.5 | ERROR: rhdh-bsp-orchestrator.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-orchestrator:bs_1.54.9__6.2.4' does not end with '__6.2.5'; rhdh-bsp-orchestrator.yaml: spec.version '6.2.4' does not match package version '6.2.5' (patch version change) |
-| orchestrator | plugins/orchestrator-backend | 1.54.6 | @red-hat-developer-hub/backstage-plugin-orchestrator-backend | 8.13.3 | ERROR: rhdh-bsp-orchestrator-backend.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-orchestrator-backend:bs_1.54.9__8.13.2' does not end with '__8.13.3'; rhdh-bsp-orchestrator-backend.yaml: spec.version '8.13.2' does not match package version '8.13.3' (patch version change) |
-| orchestrator | plugins/orchestrator-backend-module-loki | 1.54.6 | @red-hat-developer-hub/backstage-plugin-orchestrator-backend-module-loki | 1.5.2 | ERROR: rhdh-bsp-orchestrator-backend-mod-loki.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-orchestrator-backend-module-loki:bs_1.54.9__1.5.1' does not end with '__1.5.2'; rhdh-bsp-orchestrator-backend-mod-loki.yaml: spec.version '1.5.1' does not match package version '1.5.2' (patch version change) |
-| orchestrator | plugins/orchestrator-form-widgets | 1.54.6 | @red-hat-developer-hub/backstage-plugin-orchestrator-form-widgets | 2.2.2 | ERROR: rhdh-bsp-orchestrator-form-widgets.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-orchestrator-form-widgets:bs_1.54.9__2.2.1' does not end with '__2.2.2'; rhdh-bsp-orchestrator-form-widgets.yaml: spec.version '2.2.1' does not match package version '2.2.2' (patch version change) |
-| orchestrator | plugins/scaffolder-backend-module-orchestrator | 1.54.6 | @red-hat-developer-hub/backstage-plugin-scaffolder-backend-module-orchestrator | 1.8.2 | ERROR: rhdh-bsp-scaffolder-backend-mod-orchestrator.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-scaffolder-backend-module-orchestrator:bs_1.54.9__1.8.1' does not end with '__1.8.2'; rhdh-bsp-scaffolder-backend-mod-orchestrator.yaml: spec.version '1.8.1' does not match package version '1.8.2' (patch version change) |
+| orchestrator | plugins/orchestrator | 1.54.6 | @red-hat-developer-hub/backstage-plugin-orchestrator | 6.2.5 | OK |
+| orchestrator | plugins/orchestrator-backend | 1.54.6 | @red-hat-developer-hub/backstage-plugin-orchestrator-backend | 8.13.3 | OK |
+| orchestrator | plugins/orchestrator-backend-module-loki | 1.54.6 | @red-hat-developer-hub/backstage-plugin-orchestrator-backend-module-loki | 1.5.2 | OK |
+| orchestrator | plugins/orchestrator-form-widgets | 1.54.6 | @red-hat-developer-hub/backstage-plugin-orchestrator-form-widgets | 2.2.2 | OK |
+| orchestrator | plugins/scaffolder-backend-module-orchestrator | 1.54.6 | @red-hat-developer-hub/backstage-plugin-scaffolder-backend-module-orchestrator | 1.8.2 | OK |
 | quay | plugins/quay | 1.54.7 | @backstage-community/plugin-quay | 1.38.3 | OK |
 | quay | plugins/quay-actions | 1.54.7 | @backstage-community/plugin-scaffolder-backend-module-quay | 2.22.1 | OK |
 | quay | plugins/quay-backend | 1.54.7 | @backstage-community/plugin-quay-backend | 1.18.1 | OK |
