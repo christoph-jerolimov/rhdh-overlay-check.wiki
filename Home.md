@@ -1,13 +1,14 @@
 ## Overlay version check
 
-_Last updated: 2026-10-28T12:36:14Z (automated)_
+_Last updated: 2026-10-29T12:46:14Z (automated)_
 
 | Status | Count | % |
 | --- | --- | --- |
 | ERROR: could not read source.json | 1 | 1.6% |
 | ERROR: minor version change | 31 | 48.4% |
-| OK | 32 | 50.0% |
-| NOK | 32 | 50.0% |
+| ERROR: patch version change | 1 | 1.6% |
+| OK | 31 | 48.4% |
+| NOK | 33 | 51.6% |
 | Sum | 64 | 100% |
 
 | Overlay workspace | Overlay package folder | Source backstage version | Source package name | Source package version | Status / Error |
@@ -46,7 +47,7 @@ _Last updated: 2026-10-28T12:36:14Z (automated)_
 | jfrog-artifactory | plugins/jfrog-artifactory | 1.54.7 | @backstage-community/plugin-jfrog-artifactory | 2.0.3 | OK |
 | multi-source-security-viewer | plugins/multi-source-security-viewer | 1.54.5 | @backstage-community/plugin-multi-source-security-viewer | 1.0.3 | OK |
 | multi-source-security-viewer | plugins/multi-source-security-viewer-backend | 1.54.5 | @backstage-community/plugin-multi-source-security-viewer-backend | 0.7.0 | OK |
-| nexus-repository-manager | plugins/nexus-repository-manager | 1.54.7 | @backstage-community/plugin-nexus-repository-manager | 1.27.4 | OK |
+| nexus-repository-manager | plugins/nexus-repository-manager | 1.54.7 | @backstage-community/plugin-nexus-repository-manager | 1.27.5 | ERROR: backstage-community-plugin-nexus-repository-manager.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-nexus-repository-manager:bs_1.54.9__1.27.4' does not end with '__1.27.5'; backstage-community-plugin-nexus-repository-manager.yaml: spec.version '1.27.4' does not match package version '1.27.5' (patch version change) |
 | ocm |  |  |  |  | ERROR: could not read .clones/overlay/workspaces/ocm/source.json: ENOENT: no such file or directory, open '.clones/overlay/workspaces/ocm/source.json' |
 | orchestrator | plugins/orchestrator | 1.54.6 | @red-hat-developer-hub/backstage-plugin-orchestrator | 6.3.0 | ERROR: rhdh-bsp-orchestrator.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-orchestrator:bs_1.54.9__6.2.5' does not end with '__6.3.0'; rhdh-bsp-orchestrator.yaml: spec.version '6.2.5' does not match package version '6.3.0' (minor version change) |
 | orchestrator | plugins/orchestrator-backend | 1.54.6 | @red-hat-developer-hub/backstage-plugin-orchestrator-backend | 8.14.0 | ERROR: rhdh-bsp-orchestrator-backend.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-orchestrator-backend:bs_1.54.9__8.13.3' does not end with '__8.14.0'; rhdh-bsp-orchestrator-backend.yaml: spec.version '8.13.3' does not match package version '8.14.0' (minor version change) |
