@@ -1,14 +1,14 @@
 ## Overlay version check
 
-_Last updated: 2026-11-04T14:15:15Z (automated)_
+_Last updated: 2026-11-05T14:28:32Z (automated)_
 
 | Status | Count | % |
 | --- | --- | --- |
 | ERROR: could not read source.json | 1 | 1.6% |
-| ERROR: minor version change | 31 | 48.4% |
-| ERROR: patch version change | 3 | 4.7% |
-| OK | 29 | 45.3% |
-| NOK | 35 | 54.7% |
+| ERROR: minor version change | 32 | 50.0% |
+| ERROR: patch version change | 4 | 6.3% |
+| OK | 27 | 42.2% |
+| NOK | 37 | 57.8% |
 | Sum | 64 | 100% |
 
 | Overlay workspace | Overlay package folder | Source backstage version | Source package name | Source package version | Status / Error |
@@ -18,9 +18,9 @@ _Last updated: 2026-11-04T14:15:15Z (automated)_
 | adoption-insights | plugins/adoption-insights-backend | 1.54.6 | @red-hat-developer-hub/backstage-plugin-adoption-insights-backend | 1.1.1 | ERROR: rhdh-bsp-adoption-insights-backend.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-adoption-insights-backend:bs_1.54.9__1.0.4' does not end with '__1.1.1'; rhdh-bsp-adoption-insights-backend.yaml: spec.version '1.0.4' does not match package version '1.1.1' (minor version change) |
 | adoption-insights | plugins/analytics-module-adoption-insights | 1.54.6 | @red-hat-developer-hub/backstage-plugin-analytics-module-adoption-insights | 1.1.1 | ERROR: rhdh-bsp-analytics-mod-adoption-insights.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-analytics-module-adoption-insights:bs_1.54.9__1.0.4' does not end with '__1.1.1'; rhdh-bsp-analytics-mod-adoption-insights.yaml: spec.version '1.0.4' does not match package version '1.1.1' (minor version change) |
 | ai-integrations | plugins/catalog-backend-module-model-catalog | 1.54.6 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-model-catalog | 1.2.0 | OK |
-| ai-integrations | plugins/catalog-techdoc-url-reader-backend | 1.54.6 | @red-hat-developer-hub/backstage-plugin-catalog-techdoc-url-reader-backend | 0.8.0 | OK |
+| ai-integrations | plugins/catalog-techdoc-url-reader-backend | 1.54.6 | @red-hat-developer-hub/backstage-plugin-catalog-techdoc-url-reader-backend | 0.8.1 | ERROR: rhdh-bs-plugin-catalog-techdoc-url-reader-backend.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-catalog-techdoc-url-reader-backend:bs_1.54.9__0.8.0' does not end with '__0.8.1'; rhdh-bs-plugin-catalog-techdoc-url-reader-backend.yaml: spec.version '0.8.0' does not match package version '0.8.1' (patch version change) |
 | ai-integrations | plugins/catalog-backend-module-ai-resource-extensions | 1.54.6 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-ai-resource-extensions | 0.6.0 | OK |
-| ai-integrations | plugins/catalog-backend-module-ai-resource-agent | 1.54.6 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-ai-resource-agent | 0.5.0 | OK |
+| ai-integrations | plugins/catalog-backend-module-ai-resource-agent | 1.54.6 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-ai-resource-agent | 0.6.0 | ERROR: rhdh-bs-plugin-catalog-backend-module-ai-resource-agent.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-catalog-backend-module-ai-resource-agent:bs_1.54.9__0.5.0' does not end with '__0.6.0'; rhdh-bs-plugin-catalog-backend-module-ai-resource-agent.yaml: spec.version '0.5.0' does not match package version '0.6.0' (minor version change) |
 | ai-integrations | plugins/catalog-backend-module-ai-model-server | 1.54.6 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-ai-model-server | 0.4.0 | OK |
 | ai-integrations | plugins/kserve-kubeflow-connector-backend | 1.54.6 | @red-hat-developer-hub/backstage-plugin-kserve-kubeflow-connector-backend | 0.4.0 | OK |
 | ai-integrations | plugins/catalog-backend-module-mcp-registry-provider | 1.54.6 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-mcp-registry-provider | 0.3.0 | OK |
@@ -34,8 +34,8 @@ _Last updated: 2026-11-04T14:15:15Z (automated)_
 | app-defaults | plugins/app-integrations | 1.54.6 | @red-hat-developer-hub/backstage-plugin-app-integrations | 1.2.0 | OK |
 | argocd | plugins/argocd | 1.54.7 | @backstage-community/plugin-argocd | 3.1.3 | OK |
 | argocd | plugins/argocd-backend | 1.54.7 | @backstage-community/plugin-argocd-backend | 1.7.2 | OK |
-| bulk-import | plugins/bulk-import | 1.54.6 | @red-hat-developer-hub/backstage-plugin-bulk-import | 9.2.1 | ERROR: red-hat-developer-hub-backstage-plugin-bulk-import.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-bulk-import:bs_1.54.9__9.1.1' does not end with '__9.2.1'; red-hat-developer-hub-backstage-plugin-bulk-import.yaml: spec.version '9.1.1' does not match package version '9.2.1' (minor version change) |
-| bulk-import | plugins/bulk-import-backend | 1.54.6 | @red-hat-developer-hub/backstage-plugin-bulk-import-backend | 9.2.1 | ERROR: red-hat-developer-hub-backstage-plugin-bulk-import-backend.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-bulk-import-backend:bs_1.54.9__9.1.1' does not end with '__9.2.1'; red-hat-developer-hub-backstage-plugin-bulk-import-backend.yaml: spec.version '9.1.1' does not match package version '9.2.1' (minor version change) |
+| bulk-import | plugins/bulk-import | 1.54.6 | @red-hat-developer-hub/backstage-plugin-bulk-import | 9.2.2 | ERROR: red-hat-developer-hub-backstage-plugin-bulk-import.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-bulk-import:bs_1.54.9__9.1.1' does not end with '__9.2.2'; red-hat-developer-hub-backstage-plugin-bulk-import.yaml: spec.version '9.1.1' does not match package version '9.2.2' (minor version change) |
+| bulk-import | plugins/bulk-import-backend | 1.54.6 | @red-hat-developer-hub/backstage-plugin-bulk-import-backend | 9.2.2 | ERROR: red-hat-developer-hub-backstage-plugin-bulk-import-backend.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-bulk-import-backend:bs_1.54.9__9.1.1' does not end with '__9.2.2'; red-hat-developer-hub-backstage-plugin-bulk-import-backend.yaml: spec.version '9.1.1' does not match package version '9.2.2' (minor version change) |
 | extensions | plugins/catalog-backend-module-extensions | 1.54.6 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-extensions | 1.1.1 | ERROR: rhdh-bsp-ctlg-backend-mod-extensions.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-catalog-backend-module-extensions:bs_1.54.9__1.0.2' does not end with '__1.1.1'; rhdh-bsp-ctlg-backend-mod-extensions.yaml: spec.version '1.0.2' does not match package version '1.1.1' (minor version change) |
 | extensions | plugins/extensions | 1.54.6 | @red-hat-developer-hub/backstage-plugin-extensions | 1.1.1 | ERROR: rhdh-bsp-extensions.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-extensions:bs_1.54.9__1.0.2' does not end with '__1.1.1'; rhdh-bsp-extensions.yaml: spec.version '1.0.2' does not match package version '1.1.1' (minor version change) |
 | extensions | plugins/extensions-backend | 1.54.6 | @red-hat-developer-hub/backstage-plugin-extensions-backend | 1.1.1 | ERROR: rhdh-bsp-extensions-backend.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-extensions-backend:bs_1.54.9__1.0.2' does not end with '__1.1.1'; rhdh-bsp-extensions-backend.yaml: spec.version '1.0.2' does not match package version '1.1.1' (minor version change) |
