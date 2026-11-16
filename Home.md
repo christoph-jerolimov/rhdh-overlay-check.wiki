@@ -1,13 +1,13 @@
 ## Overlay version check
 
-_Last updated: 2026-11-13T14:25:06Z (automated)_
+_Last updated: 2026-11-16T15:30:18Z (automated)_
 
 | Status | Count | % |
 | --- | --- | --- |
 | ERROR: could not read source.json | 1 | 1.5% |
 | ERROR: expected exactly 1 metadata yaml | 2 | 3.0% |
-| ERROR: minor version change | 37 | 56.1% |
-| ERROR: patch version change | 3 | 4.5% |
+| ERROR: minor version change | 38 | 57.6% |
+| ERROR: patch version change | 2 | 3.0% |
 | OK | 23 | 34.8% |
 | NOK | 43 | 65.2% |
 | Sum | 66 | 100% |
@@ -21,7 +21,7 @@ _Last updated: 2026-11-13T14:25:06Z (automated)_
 | ai-integrations | plugins/catalog-backend-module-model-catalog | 1.54.6 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-model-catalog | 1.2.0 | OK |
 | ai-integrations | plugins/catalog-techdoc-url-reader-backend | 1.54.6 | @red-hat-developer-hub/backstage-plugin-catalog-techdoc-url-reader-backend | 0.8.1 | OK |
 | ai-integrations | plugins/catalog-backend-module-ai-resource-extensions | 1.54.6 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-ai-resource-extensions | 0.6.0 | OK |
-| ai-integrations | plugins/catalog-backend-module-ai-resource-agent | 1.54.6 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-ai-resource-agent | 0.6.0 | OK |
+| ai-integrations | plugins/catalog-backend-module-ai-resource-agent | 1.54.6 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-ai-resource-agent | 0.7.0 | OK |
 | ai-integrations | plugins/catalog-backend-module-ai-model-server | 1.54.6 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-ai-model-server | 0.4.0 | OK |
 | ai-integrations | plugins/kserve-kubeflow-connector-backend | 1.54.6 | @red-hat-developer-hub/backstage-plugin-kserve-kubeflow-connector-backend | 0.4.0 | OK |
 | ai-integrations | plugins/catalog-backend-module-mcp-registry-provider | 1.54.6 | @red-hat-developer-hub/backstage-plugin-catalog-backend-module-mcp-registry-provider | 0.3.0 | OK |
@@ -48,8 +48,8 @@ _Last updated: 2026-11-13T14:25:06Z (automated)_
 | intelligent-assistant | plugins/intelligent-assistant | 1.54.6 | @red-hat-developer-hub/backstage-plugin-intelligent-assistant | 5.3.10 | OK |
 | intelligent-assistant | plugins/intelligent-assistant-backend | 1.54.6 | @red-hat-developer-hub/backstage-plugin-intelligent-assistant-backend | 5.3.10 | OK |
 | jfrog-artifactory | plugins/jfrog-artifactory | 1.56.3 | @backstage-community/plugin-jfrog-artifactory | 2.1.0 | ERROR: backstage-community-plugin-jfrog-artifactory.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-jfrog-artifactory:bs_1.54.9__2.0.3' does not end with '__2.1.0'; backstage-community-plugin-jfrog-artifactory.yaml: spec.version '2.0.3' does not match package version '2.1.0' (minor version change) |
-| multi-source-security-viewer | plugins/multi-source-security-viewer | 1.54.5 | @backstage-community/plugin-multi-source-security-viewer | 1.0.3 | OK |
-| multi-source-security-viewer | plugins/multi-source-security-viewer-backend | 1.54.5 | @backstage-community/plugin-multi-source-security-viewer-backend | 0.7.0 | OK |
+| multi-source-security-viewer | plugins/multi-source-security-viewer | 1.56.2 | @backstage-community/plugin-multi-source-security-viewer | 1.0.3 | OK |
+| multi-source-security-viewer | plugins/multi-source-security-viewer-backend | 1.56.2 | @backstage-community/plugin-multi-source-security-viewer-backend | 0.7.0 | OK |
 | nexus-repository-manager | plugins/nexus-repository-manager | 1.54.7 | @backstage-community/plugin-nexus-repository-manager | 1.27.5 | ERROR: backstage-community-plugin-nexus-repository-manager.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-nexus-repository-manager:bs_1.54.9__1.27.4' does not end with '__1.27.5'; backstage-community-plugin-nexus-repository-manager.yaml: spec.version '1.27.4' does not match package version '1.27.5' (patch version change) |
 | ocm |  |  |  |  | ERROR: could not read .clones/overlay/workspaces/ocm/source.json: ENOENT: no such file or directory, open '.clones/overlay/workspaces/ocm/source.json' |
 | orchestrator | plugins/orchestrator | 1.56.4 | @red-hat-developer-hub/backstage-plugin-orchestrator | 6.3.2 | ERROR: rhdh-bsp-orchestrator.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-orchestrator:bs_1.54.9__6.2.5' does not end with '__6.3.2'; rhdh-bsp-orchestrator.yaml: spec.version '6.2.5' does not match package version '6.3.2' (minor version change) |
@@ -61,7 +61,7 @@ _Last updated: 2026-11-13T14:25:06Z (automated)_
 | quay | plugins/quay-actions | 1.54.7 | @backstage-community/plugin-scaffolder-backend-module-quay | 2.22.1 | OK |
 | quay | plugins/quay-backend | 1.54.7 | @backstage-community/plugin-quay-backend | 1.18.1 | OK |
 | quickstart | plugins/quickstart | 1.54.6 | @red-hat-developer-hub/backstage-plugin-quickstart | 2.3.0 | ERROR: rhdh-bsp-quickstart.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-quickstart:bs_1.54.9__2.2.0' does not end with '__2.3.0'; rhdh-bsp-quickstart.yaml: spec.version '2.2.0' does not match package version '2.3.0' (minor version change) |
-| rbac | plugins/rbac | 1.54.7 | @backstage-community/plugin-rbac | 2.3.7 | ERROR: backstage-community-plugin-rbac.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-rbac:bs_1.54.9__2.3.6' does not end with '__2.3.7'; backstage-community-plugin-rbac.yaml: spec.version '2.3.6' does not match package version '2.3.7' (patch version change) |
+| rbac | plugins/rbac | 1.56.5 | @backstage-community/plugin-rbac | 2.4.0 | ERROR: backstage-community-plugin-rbac.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-rbac:bs_1.54.9__2.3.6' does not end with '__2.4.0'; backstage-community-plugin-rbac.yaml: spec.version '2.3.6' does not match package version '2.4.0' (minor version change) |
 | scorecard | plugins/scorecard | 1.56.4 | @red-hat-developer-hub/backstage-plugin-scorecard | 4.6.1 | ERROR: rhdh-bsp-scorecard.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-scorecard:bs_1.54.9__4.5.2' does not end with '__4.6.1'; rhdh-bsp-scorecard.yaml: spec.version '4.5.2' does not match package version '4.6.1' (minor version change) |
 | scorecard | plugins/scorecard-backend | 1.56.4 | @red-hat-developer-hub/backstage-plugin-scorecard-backend | 4.6.1 | ERROR: rhdh-bsp-scorecard-backend.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-scorecard-backend:bs_1.54.9__4.5.2' does not end with '__4.6.1'; rhdh-bsp-scorecard-backend.yaml: spec.version '4.5.2' does not match package version '4.6.1' (minor version change) |
 | scorecard | plugins/scorecard-backend-module-github | 1.56.4 | @red-hat-developer-hub/backstage-plugin-scorecard-backend-module-github | 4.6.1 | ERROR: rhdh-bsp-scorecard-backend-mod-github.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-scorecard-backend-module-github:bs_1.54.9__4.5.2' does not end with '__4.6.1'; rhdh-bsp-scorecard-backend-mod-github.yaml: spec.version '4.5.2' does not match package version '4.6.1' (minor version change) |
@@ -75,8 +75,8 @@ _Last updated: 2026-11-13T14:25:06Z (automated)_
 | scorecard | plugins/scorecard-backend-module-dora | 1.56.4 | @red-hat-developer-hub/backstage-plugin-scorecard-backend-module-dora | 0.3.1 | ERROR: rhdh-bsp-scorecard-backend-mod-dora.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-scorecard-backend-module-dora:bs_1.54.9__0.2.6' does not end with '__0.3.1'; rhdh-bsp-scorecard-backend-mod-dora.yaml: spec.version '0.2.6' does not match package version '0.3.1' (minor version change) |
 | servicenow | plugins/servicenow | 1.56.3 | @backstage-community/plugin-servicenow | 1.16.0 | ERROR: backstage-community-plugin-servicenow.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-servicenow:bs_1.54.9__1.15.3' does not end with '__1.16.0'; backstage-community-plugin-servicenow.yaml: spec.version '1.15.3' does not match package version '1.16.0' (minor version change) |
 | servicenow | plugins/servicenow-backend | 1.56.3 | @backstage-community/plugin-servicenow-backend | 1.15.0 | ERROR: backstage-community-plugin-servicenow-backend.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-servicenow-backend:bs_1.54.9__1.14.1' does not end with '__1.15.0'; backstage-community-plugin-servicenow-backend.yaml: spec.version '1.14.1' does not match package version '1.15.0' (minor version change) |
-| tekton | plugins/tekton | 1.54.7 | @backstage-community/plugin-tekton | 4.0.5 | OK |
+| tekton | plugins/tekton | 1.56.4 | @backstage-community/plugin-tekton | 4.0.5 | OK |
 | theme | plugins/theme | 1.54.6 | @red-hat-developer-hub/backstage-plugin-theme | 1.5.1 | ERROR: red-hat-developer-hub-backstage-plugin-theme.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-theme:bs_1.54.9__1.4.2' does not end with '__1.5.1'; red-hat-developer-hub-backstage-plugin-theme.yaml: spec.version '1.4.2' does not match package version '1.5.1' (minor version change) |
 | theme | plugins/qe-theme | 1.54.6 | @red-hat-developer-hub/backstage-plugin-qe-theme | 0.13.0 | ERROR: red-hat-developer-hub-backstage-plugin-qe-theme.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-qe-theme:bs_1.54.9__0.12.0' does not end with '__0.13.0'; red-hat-developer-hub-backstage-plugin-qe-theme.yaml: spec.version '0.12.0' does not match package version '0.13.0' (minor version change) |
-| topology | plugins/topology | 1.54.7 | @backstage-community/plugin-topology | 3.0.7 | OK |
-| translations | plugins/translations | 1.54.6 | @red-hat-developer-hub/backstage-plugin-translations | 0.7.0 | ERROR: red-hat-developer-hub-backstage-plugin-translations.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-translations:bs_1.54.9__0.6.0' does not end with '__0.7.0'; red-hat-developer-hub-backstage-plugin-translations.yaml: spec.version '0.6.0' does not match package version '0.7.0' (minor version change) |
+| topology | plugins/topology | 1.56.2 | @backstage-community/plugin-topology | 3.0.7 | OK |
+| translations | plugins/translations | 1.56.4 | @red-hat-developer-hub/backstage-plugin-translations | 0.7.0 | ERROR: red-hat-developer-hub-backstage-plugin-translations.yaml: spec.dynamicArtifact 'oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-translations:bs_1.54.9__0.6.0' does not end with '__0.7.0'; red-hat-developer-hub-backstage-plugin-translations.yaml: spec.version '0.6.0' does not match package version '0.7.0' (minor version change) |
